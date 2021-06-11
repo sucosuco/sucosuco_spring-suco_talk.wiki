@@ -9,3 +9,8 @@
 
 ### [20210529 기능 목록 회의](https://github.com/sucosuco/sucosuco_spring-suco_talk/wiki/20210529-기능-목록-회의)
 ### [20210529 API명세](https://github.com/sucosuco/sucosuco_spring-suco_talk/wiki/20210529-API-명세)
+
+## 20210601
+
+### [20210601 기능 목록 회의](https://github.com/sucosuco/sucosuco_spring-suco_talk/wiki/20210601-기능-목록-회의)
+### [20210601 API명세](https://github.com/sucosuco/sucosuco_spring-suco_talk/wiki/20210601-API-명세)
