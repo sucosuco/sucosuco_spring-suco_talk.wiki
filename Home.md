@@ -17,3 +17,6 @@
 
 ## 20210611
 ### [20210611 회의목록](https://github.com/sucosuco/sucosuco_spring-suco_talk/wiki/20210611-회의목록)
+
+## 020210616
+### [20210611 회의목록](https://github.com/sucosuco/sucosuco_spring-suco_talk/wiki/20210616-간이-회의)
